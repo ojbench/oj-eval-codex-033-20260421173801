@@ -1,0 +1,12 @@
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+code
+
+
+# Ignore local test binaries and cores
+core.*
+test*
+*.o
+*.out
